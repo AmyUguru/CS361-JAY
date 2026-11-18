@@ -1,0 +1,55 @@
+// keywords
+boolean
+else
+if
+int
+main
+while
+void
+// separators
+(
+)
+{
+}
+;
+, // comma
+// operators
+||
+!
+&&
+!=
+==
+>=
+<=
+<
+>
+/
+*
+-
++
+=
+// identifiers
+a
+aa
+x
+counter
+a3
+do // identifier
+True // identifier
+False // identifier
+X3
+TRUE // identifier
+// literals
+true
+false
+0
+08
+256
+4894309432
+432205294320580285
+// lexical errors
+3aaa2
+@
+&
+|
+~

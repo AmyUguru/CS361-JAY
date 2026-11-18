@@ -1,0 +1,8 @@
+// empty statements, empty blocks, nested blocks, while with an empty body
+void main ( ) {
+  int i;
+  ;
+  { }
+  { ; { i = 1; } }
+  while (i < 3) ;
+}

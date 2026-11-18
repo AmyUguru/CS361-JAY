@@ -1,0 +1,16 @@
+tests/comments.jay
+Token 1 - Type: Keyword - Value: void
+Token 2 - Type: Keyword - Value: main
+Token 3 - Type: Separator - Value: (
+Token 4 - Type: Separator - Value: )
+Token 5 - Type: Separator - Value: {
+Token 6 - Type: Keyword - Value: int
+Token 7 - Type: Identifier - Value: i
+Token 8 - Type: Separator - Value: ;
+Token 9 - Type: Identifier - Value: i
+Token 10 - Type: Operator - Value: =
+Token 11 - Type: Literal - Value: 10
+Token 12 - Type: Operator - Value: /
+Token 13 - Type: Literal - Value: 2
+Token 14 - Type: Separator - Value: ;
+Token 15 - Type: Separator - Value: }

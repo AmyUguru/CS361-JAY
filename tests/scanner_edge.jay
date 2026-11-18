@@ -1,0 +1,17 @@
+// two comment lines in a row
+// the second one must be skipped too
+x = 10/2; // division then a comment
+08
+3a
+a3
+:=
+<>
+<=>
+&&&
+|
+&
+a@b
+int@
+7/
+	tabs	and		spaces
+// comment at the end of the file with no newline after it

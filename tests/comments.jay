@@ -1,0 +1,7 @@
+// a JAY program with comments everywhere
+void main ( ) { // the header
+  int i; // a declaration
+  // two comment lines in a row
+  // right before a statement
+  i = 10 / 2; // division is not a comment
+} // the end

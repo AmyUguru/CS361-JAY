@@ -1,0 +1,7 @@
+// Missing separator: the ) of the if condition
+void main(){
+int i;
+if (i < 3 {
+i = 1;
+}
+}

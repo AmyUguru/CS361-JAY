@@ -1,0 +1,7 @@
+// JAY program that uses ||
+void main(){
+boolean b1;
+boolean b2;
+boolean b3;
+b3 = b1 || b2;
+}

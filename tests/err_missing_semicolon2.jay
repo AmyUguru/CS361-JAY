@@ -1,0 +1,6 @@
+// a = 5 has no semicolon, the parser sees b instead
+void main ( ) {
+  int a, b;
+  a = 5
+  b = 6;
+}

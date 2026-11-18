@@ -1,0 +1,6 @@
+// declarations must all come before the statements
+void main ( ) {
+  int i;
+  i = 1;
+  int j;
+}

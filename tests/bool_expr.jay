@@ -1,0 +1,8 @@
+// ! binds to a factor, && before ||
+void main ( ) {
+  int x, y;
+  boolean b, r;
+  r = !b && (x < 3 || y >= 2);
+  r = x != y || !(x == y);
+  r = !true;
+}

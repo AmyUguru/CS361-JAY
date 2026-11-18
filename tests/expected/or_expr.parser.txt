@@ -1,0 +1,12 @@
+
+Abstract syntax of the JAY Program: 
+  Declarations: 
+    Declarations = {<b1, boolean>, <b2, boolean>, <b3, boolean>}
+  Block: 
+    Assignment: 
+      Variable: b3
+      Binary: 
+        Operator: ||
+        Variable: b1
+        Variable: b2
+

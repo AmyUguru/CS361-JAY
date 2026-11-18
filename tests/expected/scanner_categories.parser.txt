@@ -1,0 +1,2 @@
+Syntax error - Expecting: void But saw: Keyword = boolean
+Exception in thread "main" java.lang.RuntimeException: Syntax error - Expecting: void But saw: Keyword = boolean

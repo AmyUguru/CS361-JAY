@@ -1,0 +1,2 @@
+Syntax error - Expecting: Identifier | Literal | ( But saw: Other = 3a
+Exception in thread "main" java.lang.RuntimeException: Syntax error - Expecting: Identifier | Literal | ( But saw: Other = 3a

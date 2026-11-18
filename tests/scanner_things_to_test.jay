@@ -1,0 +1,22 @@
+// Things to test!
+1!2 // literal operator literal
+1!=2 // literal operator (!=) literal
+1! == 3 // 1 != = 3 literal operator operator literal
+1==>4 // literal operator (==) operator (>) literal
+** // operator operator
+True && False // Identifier operator identifier
+// Missing tests
+// Lexical errors
+2.5 // we do not understand .
+:
+\
+[
+]
+// Identifier
+Xy1 // Capital first letter
+// tests influenced from other languages
+1,000,000        // Literal separator literal separator literal
+/* test */        // operator operator identifier operator operator
+// Negative numbers
+!5 // operator literal
+!== // operator(!=) operator(=)
