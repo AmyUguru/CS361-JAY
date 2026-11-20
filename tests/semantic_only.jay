@@ -1,0 +1,6 @@
+// This is not a concrete syntax error but a semantic error:
+// it is not detected during the parsing, the program must parse fine
+void main(){
+int x;
+x = true;
+}

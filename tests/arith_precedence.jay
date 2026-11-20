@@ -1,0 +1,8 @@
+// parentheses, precedence of * over +, left associativity of - and /
+void main ( ) {
+  int a, b, c;
+  a = (2 + 3) * 4;
+  b = 2 + 3 * 4;
+  c = a - b - 1;
+  a = 10 / 2 / 5;
+}

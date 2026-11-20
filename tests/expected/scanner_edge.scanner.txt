@@ -1,0 +1,27 @@
+tests/scanner_edge.jay
+Token 1 - Type: Identifier - Value: x
+Token 2 - Type: Operator - Value: =
+Token 3 - Type: Literal - Value: 10
+Token 4 - Type: Operator - Value: /
+Token 5 - Type: Literal - Value: 2
+Token 6 - Type: Separator - Value: ;
+Token 7 - Type: Literal - Value: 08
+Token 8 - Type: Other - Value: 3a
+Token 9 - Type: Identifier - Value: a3
+Token 10 - Type: Other - Value: :
+Token 11 - Type: Operator - Value: =
+Token 12 - Type: Operator - Value: <
+Token 13 - Type: Operator - Value: >
+Token 14 - Type: Operator - Value: <=
+Token 15 - Type: Operator - Value: >
+Token 16 - Type: Operator - Value: &&
+Token 17 - Type: Other - Value: &
+Token 18 - Type: Other - Value: |
+Token 19 - Type: Other - Value: &
+Token 20 - Type: Other - Value: a@b
+Token 21 - Type: Other - Value: int@
+Token 22 - Type: Literal - Value: 7
+Token 23 - Type: Operator - Value: /
+Token 24 - Type: Identifier - Value: tabs
+Token 25 - Type: Identifier - Value: and
+Token 26 - Type: Identifier - Value: spaces

@@ -1,0 +1,2 @@
+Syntax error - Expecting: void But saw: Identifier = x
+Exception in thread "main" java.lang.RuntimeException: Syntax error - Expecting: void But saw: Identifier = x

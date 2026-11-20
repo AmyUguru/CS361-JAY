@@ -1,0 +1,20 @@
+
+Abstract syntax of the JAY Program: 
+  Declarations: 
+    Declarations = {<i, int>}
+  Block: 
+    Skip: 
+    Block: 
+    Block: 
+      Skip: 
+      Block: 
+        Assignment: 
+          Variable: i
+          Value: 1
+    Loop: 
+      Binary: 
+        Operator: <
+        Variable: i
+        Value: 3
+      Skip: 
+

@@ -1,0 +1,10 @@
+// JAY program that computes the max of 2 ints
+void main(){
+	int x,y,max;
+	if (x > y){
+		max = x;
+}
+else {
+	max = y;
+}
+}

@@ -1,0 +1,2 @@
+Syntax error - Expecting: void But saw: Keyword = main
+Exception in thread "main" java.lang.RuntimeException: Syntax error - Expecting: void But saw: Keyword = main

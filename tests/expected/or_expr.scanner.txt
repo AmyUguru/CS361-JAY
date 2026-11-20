@@ -1,0 +1,22 @@
+tests/or_expr.jay
+Token 1 - Type: Keyword - Value: void
+Token 2 - Type: Keyword - Value: main
+Token 3 - Type: Separator - Value: (
+Token 4 - Type: Separator - Value: )
+Token 5 - Type: Separator - Value: {
+Token 6 - Type: Keyword - Value: boolean
+Token 7 - Type: Identifier - Value: b1
+Token 8 - Type: Separator - Value: ;
+Token 9 - Type: Keyword - Value: boolean
+Token 10 - Type: Identifier - Value: b2
+Token 11 - Type: Separator - Value: ;
+Token 12 - Type: Keyword - Value: boolean
+Token 13 - Type: Identifier - Value: b3
+Token 14 - Type: Separator - Value: ;
+Token 15 - Type: Identifier - Value: b3
+Token 16 - Type: Operator - Value: =
+Token 17 - Type: Identifier - Value: b1
+Token 18 - Type: Operator - Value: ||
+Token 19 - Type: Identifier - Value: b2
+Token 20 - Type: Separator - Value: ;
+Token 21 - Type: Separator - Value: }

@@ -1,0 +1,7 @@
+// if { instead of if ( ... )
+void main(){
+int x;
+if {
+x = 1;
+}
+}

@@ -1,0 +1,11 @@
+// all six relational operators
+void main ( ) {
+  int x, y;
+  boolean b;
+  b = x < y;
+  b = x <= y;
+  b = x > y;
+  b = x >= y;
+  b = x == y;
+  b = x != y;
+}

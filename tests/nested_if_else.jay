@@ -1,0 +1,12 @@
+// nested if/else, the else without braces belongs to the closest if
+void main ( ) {
+  int x, y;
+  boolean b;
+  x = 1;
+  y = 2;
+  if (x < y)
+    if (b) x = 10; else y = 20;
+  else {
+    if (x == y) { b = true; }
+  }
+}

@@ -1,0 +1,7 @@
+tests/empty_program.jay
+Token 1 - Type: Keyword - Value: void
+Token 2 - Type: Keyword - Value: main
+Token 3 - Type: Separator - Value: (
+Token 4 - Type: Separator - Value: )
+Token 5 - Type: Separator - Value: {
+Token 6 - Type: Separator - Value: }

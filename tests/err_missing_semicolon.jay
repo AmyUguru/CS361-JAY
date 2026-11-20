@@ -1,0 +1,5 @@
+// Missing semicolon after i = 7
+void main(){
+int i;
+i = 7
+}

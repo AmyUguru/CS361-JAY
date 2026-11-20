@@ -1,0 +1,10 @@
+// JAY program with an if
+void main(){
+boolean b1;
+boolean b2;
+b1 = true;
+if (b1 == true)
+{ b2 = true;}
+else
+{b2 = false;}
+}

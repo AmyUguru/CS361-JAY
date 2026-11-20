@@ -1,0 +1,9 @@
+
+Abstract syntax of the JAY Program: 
+  Declarations: 
+    Declarations = {<i, int>}
+  Block: 
+    Assignment: 
+      Variable: i
+      Value: 7
+

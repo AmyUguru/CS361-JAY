@@ -1,0 +1,5 @@
+// 3a is a lexical error (type Other), the parser reports it
+void main ( ) {
+  int x;
+  x = 3a;
+}
