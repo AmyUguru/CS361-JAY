@@ -1,0 +1,7 @@
+void main() {
+    boolean x;
+    boolean y;
+    x = true;
+    y = !x || false;
+    
+}
