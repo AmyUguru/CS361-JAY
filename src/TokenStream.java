@@ -2,9 +2,7 @@
 
 // Implementation of the Scanner for JAY
 
-// This code DOES NOT implement a scanner for JAY yet. You have to complete
-// the code and also make sure it implements a scanner for JAY - not something
-// else.
+
 
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
@@ -238,8 +236,8 @@ public class TokenStream {
 	private boolean isDigit(char c) {
 		return (c >= '0' && c <= '9');
 	}
-
 	public boolean isEndofFile() {
 		return isEof;
 	}
+	
 }
